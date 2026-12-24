@@ -24,6 +24,7 @@ A curated list of guides, checklists, peer-review workflows, and AI-assisted too
 - [Nature Skills](https://github.com/Yuan1z0825/nature-skills) — Reusable AI agent skill library (for Claude Code, Codex, OpenCode, and more) tailored to *Nature*-standard academic expression, paper polishing, and scientific figure generation. *(Includes Chinese and English documentation.)*
 - [AI Paper Checking](https://github.com/zlab-princeton-internal/ai-paper-checking) — Ready-to-use prompt workflow for checking academic ML papers with Claude Code (and other coding agents like Codex or Gemini CLI) directly inside your LaTeX/paper repository.
 - [Paper Writing Self-Review (`paper-rating`)](https://github.com/zlab-princeton-internal/paper-rating) — AI-based writing and presentation self-review that benchmarks your draft against a curated set of well-written reference papers (e.g., ConvNeXt, DenseNet, MAE, Wanda), focusing strictly on writing and presentation quality.
+- [Verify AI-Generated References Before Submission: A Checklist](https://autoresearch.me/en/guides/verify-ai-references/) — Free guide from AutoResearch (autoresearch.me) with five steps for checking references that an AI tool generated or edited: isolate AI-sourced entries, confirm existence and bibliographic details, remove entries that cannot be found, open the full text to confirm the source supports the claim, and log the status. Includes an error-type table and a status-log template; no account required.
 
 ## Peer Review & Acceptance Estimation
 
@@ -48,6 +49,7 @@ A curated list of guides, checklists, peer-review workflows, and AI-assisted too
 | [zlab-princeton-internal/wiki](https://github.com/zlab-princeton-internal/wiki) | Lab Workflow | End-to-end research, writing, rebuttal, and release handbook |
 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | AI Agent Skills | *Nature*-style academic polishing and scientific figure skills |
 | [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) | Acceptance Calibration | Blind peer-anchored acceptance probability & venue positioning |
+| [autoresearch.me verify AI references guide](https://autoresearch.me/en/guides/verify-ai-references/) | Reference Checking | Five-step manual check of AI-generated references before submission |
 
 ---
 
